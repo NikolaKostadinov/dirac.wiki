@@ -24,4 +24,14 @@ Physicists developed quantum mechanics to explain the wave-particle duality. And
 
 $$ \ket\psi = \alpha\ket0 + \beta\ket1 $$
 
-Don't fear the Greek letters and the odd brackets. Here is the explanation. We will use these triangular brackets to denote "state". For example $\ket0$ means "the 0 state of the bit" and $\ket1$ is "the 1 state". The $\ket\psi$ is our bit state. And $\alpha$ and $\beta$ are either 0 or 1. If $\alpha = 1$ and $\beta= 0$ the bit state is $\ket\psi = \ket0$. If $\alpha = 0$ and $\beta= 1$ the bit state is $\ket\psi = \ket1$.
+Don't fear the Greek letters and the odd brackets. Here is the explanation. We will use these triangular brackets (called "kets") to denote "state". For example $\ket0$ means "the 0 state of the bit" and $\ket1$ is "the 1 state". The $\ket\psi$ is our bit state. And $\alpha$ and $\beta$ are either 0 or 1. If $\alpha = 1$ and $\beta= 0$ the bit state is $\ket\psi = \ket0$. If $\alpha = 0$ and $\beta= 1$ the bit state is $\ket\psi = \ket1$.
+
+Now let's get quantum. It was mentioned that *"Quantum mechanics is based on probability."*. So let's study a bit that has unknown value. This is also called a qubit (quantum bit). We don't know whether it is 0 or 1. Mathematically we will do this by allowing $\alpha$ and $\beta$ to have any value. Their values must be related to the probability of "being in that state". For example $\alpha = 0.6$ has higher probability than $\alpha = 0.2$. How can we relate the value and its probability?
+
+Here is a fact: the sum of the probability of "being 0" and the probability of "being 1" must be 1. This is true because the qubit has only two states: 0 or 1. Only two. So if we sum up the probabilities we will get 1.
+
+Let's look again at the qubit equation: $\ket\psi = \alpha\ket0 + \beta\ket1$. Probability is a scalar but we have these weird kets. How can we get rid of them? If you are have mastered vectors you may recognize this equation. It looks like the relation between a vector, its components and the coordinate basis. If you don't understand this we recommend you to learn more about vectors. Anyway, back to the question: relationship between a ket and a scalar? Vectors are related to scalars by the dot product. Could we invent a "ket dot product"? Actually, yes. Let's say that our "ket dot product" is written like this:
+
+$$ \braket{\psi|\psi} $$
+
+The left psi is called a "bra", so the whole expression is a "bra-ket".
