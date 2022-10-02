@@ -44,6 +44,22 @@ $$ \alpha^2 + \beta^2 = 1 $$
 
 This looks like the sum of probabilities. So we can say that the state's coefficient is the square root of the state's probability.
 
-Before we end this section, we will explore what does the bra mean. Let's define that:
+Before we end this section, we will explore what does the bra mean. Let's define that the bra is:
 
-$\bra\psi = \alpha\bra0 + \beta\bra1$
+$$ \bra\psi = \bra0\alpha + \bra1\beta $$
+
+If we multiply it by its ket we get:
+
+$$ \braket{\psi|\psi} = \alpha^2\braket{0|0} + \alpha\beta\braket{0|1} + \alpha\beta\braket{1|0} + \beta^2\braket{1|1} $$
+
+To get the dot product equation we must set: $\braket{n|n} = 1$ and $\braket{n|m} = 0$. We can use the Kronecker delta to state that:
+
+$$ \braket{\mu|\nu} = \delta_{\mu\nu} $$
+
+One last thing. If $\alpha$ and $\beta$ are complex numbers the math is a bit different. We have to define that:
+
+$$ \bra\psi = \bra0\alpha^* + \bra1\beta^* $$
+
+The star is the complex conjugate of the coefficient. When the coefficients are complex they are called "probability amplitudes". In the complex realm the relation between probability: $p$ and probability amplitude: $\alpha$ is:
+
+$$ p = \alpha^*\alpha $$
