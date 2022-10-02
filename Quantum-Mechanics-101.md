@@ -34,4 +34,12 @@ Let's look again at the qubit equation: $\ket\psi = \alpha\ket0 + \beta\ket1$. P
 
 $$ \braket{\psi|\psi} $$
 
-The left psi is called a "bra", so the whole expression is a "bra-ket".
+The left psi is called a "bra", so the whole expression is a "bra-ket". This explains the weird naming. The whole "bra-ket" notation is also called "Dirac notation". It is very useful and we will use it from now on. Let's now define the "bra-ket product" as the "inner product". It will be similar to the dot product:
+ 
+$$ \braket{\psi|\psi} = \alpha^2 + \beta^2 $$
+
+Now we are setting the product to the total probability of 1:
+
+$$ \alpha^2 + \beta^2 = 1 $$
+
+This looks like the sum of probabilities. So we can say that the state's coefficient is the square root of the state's probability.
