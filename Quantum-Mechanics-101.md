@@ -22,4 +22,6 @@ Firstly, how do we know that light is a wave? Because of Thomas Young's double s
 
 Physicists developed quantum mechanics to explain the wave-particle duality. And here is their answer: probability. Quantum mechanics is based on probability. To see what's going on under the hood let's study the simplest quantum system: a single bit. A single bit has two possible states: on and off, or 1 or 0. How could we express this mathematically? Let's try this:
 
-$$ \ket\psi = \alpha\ket 0 + \beta\ket 1 $$
+$$ \ket\psi = \alpha\ket0 + \beta\ket1 $$
+
+Don't fear the Greek letters and the odd brackets. Here is the explanation. We will use these triangular brackets to denote "state". For example $\ket0$ means "the 0 state of the bit" and $\ket1$ is "the 1 state". The $\ket\psi$ is our bit state. And $\alpha$ and $\beta$ are either 0 or 1. If $\alpha = 1$ and $\beta= 0$ the bit state is $\ket\psi = \ket0$. If $\alpha = 0$ and $\beta= 1$ the bit state is $\ket\psi = \ket1$.
