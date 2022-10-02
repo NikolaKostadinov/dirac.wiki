@@ -1,3 +1,3 @@
-# Dirac Engine Wiki
+# Welcome
 
 Welcome to the Dirac Engine Wiki!
