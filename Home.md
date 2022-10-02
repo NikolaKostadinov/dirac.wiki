@@ -1,3 +1,1 @@
-# Welcome
-
-Welcome to the Dirac Engine Wiki!
+Welcome to the Dirac Engine Wiki! Here you will find everything you need to start developing with the Dirac Engine.
