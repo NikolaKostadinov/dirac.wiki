@@ -63,3 +63,5 @@ $$ \bra\psi = \bra0\alpha^* + \bra1\beta^* $$
 The star is the complex conjugate of the coefficient. When the coefficients are complex they are called "probability amplitudes". In the complex realm the relation between probability: $p$ and probability amplitude: $\alpha$ is:
 
 $$ p = \alpha^*\alpha $$
+
+This concludes our quantum state journey. But how does these probabilities explain the double slit experiment?
