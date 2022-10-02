@@ -65,3 +65,6 @@ The star is the complex conjugate of the coefficient. When the coefficients are 
 $$ p = \alpha^*\alpha $$
 
 This concludes our quantum state journey. But how does these probabilities explain the double slit experiment?
+
+## What is a wave function ?
+
