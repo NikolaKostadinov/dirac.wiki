@@ -43,3 +43,7 @@ Now we are setting the product to the total probability of 1:
 $$ \alpha^2 + \beta^2 = 1 $$
 
 This looks like the sum of probabilities. So we can say that the state's coefficient is the square root of the state's probability.
+
+Before we end this section, we will explore what does the bra mean. Let's define that:
+
+$\bra\psi = \alpha\bra0 + \beta\bra1$
