@@ -79,3 +79,27 @@ $$ \braket{\psi|\psi} = \sum_n \alpha_n^* \alpha_n $$
 Don't forget the Kronecker delta equation. We can use the vector interpretation of the ket to claim that the probability amplitude is related to the inner product of the basis and quantum states:
 
 $$ \alpha_n = \braket{n|\psi} $$
+
+This is enough. Let's study a new system based on this general case. We will think about a quantum particle in a box. One dimensional box to be precise. Our "box" will start from $x = -1$ and end at $x = 1$. Our particle could be between $x = -1$ and $x = 1$. The number of points between -1 and 1 is the number of possible. But now we arrive at the paradox: how many points are in this domain? Fortunately, we can use a very useful tool: the integral. The integral is an infinite sum. So here is how our state equation looks like:
+
+$$ \ket\psi = \int_{-\infty}^\infty \alpha_x \ket x dx $$
+
+Here $\alpha_x$ is actually a function of the position $x$. So let's replace it with the function $\psi(x)$:
+
+$$ \ket\psi = \int_{-\infty}^\infty \psi(x)\ket x dx $$
+
+This function is called the wave function. It encodes the probability amplitude of "being in the $x$ position". For example let $\psi(0) = 0.5$. This means that the probability amplitude of the particle being in the 0th position is 0.5. If we square the value we will get the probability which is 0.25 or 25%. But remember that $\psi(x)$ must be normalized.
+
+Let's see how could we normalize the wave function. Look up the generalized inner product formula. In our wave function state we can do something similar:
+
+$$ \braket{\psi|\psi} = \int_{-\infty}^\infty \psi^*(x)\psi(x) dx $$
+
+This formula may seem weird at first but remember that integrals are sums where $N = \infty$. Ok, let's say that our quantum state is normalized: $\braket{\psi|\psi} = 1$. This means that the integral must also be 1. Now let's think about probability density. The probability density functions tells us how probability is distributed. Let's think of the density function $\rho(x)$. If we integrate it we should get the total probability: 1.
+
+$$ \int_{-\infty}^\infty \rho(x) dx = 1 $$
+
+This is the same as $\int_{-\infty}^\infty \psi^*(x)\psi(x) dx$ term. We can equate probability density and probability amplitude:
+
+$$ \rho(x) = \psi^*(x)\psi(x) $$
+
+This is also known as Born's rule. So, what is a wave function? It is the square root of the probability density.
