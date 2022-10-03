@@ -1,3 +1,3 @@
 ## Overview
 
-$$ k_c t = TN^D $$
+$$ f t = k_a T N^D $$
