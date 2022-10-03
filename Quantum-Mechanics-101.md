@@ -109,3 +109,5 @@ In 1925 Erwin Schrödinger formulated an equation that predicts how the wave fun
 $$ i\hbar\frac{\partial}{\partial t}\psi = \frac{-\hbar^2}{2m}\nabla^2\psi + U\psi $$
 
 This is the famous Schrödinger equation. We won't derive it. Actually it is impossible to fully derive. But you can justify it. Anyway, if you know the wave function at one moment the equation will predict its future. This equation is responsible for the double slit experiment. If you plug in the double slit system in the equation you will get an interference pattern. This is why the answer to "is it a particle or a wave?" is "probability". This weird phenomena is a compromise of wave/particle duality. It is not very satisfying but this is how nature operates on the micro level.
+
+## What is a spinor ?
