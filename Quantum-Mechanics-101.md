@@ -103,3 +103,9 @@ This is the same as $\int_{-\infty}^\infty \psi^*(x)\psi(x) dx$ term. We can equ
 $$ \rho(x) = \psi^*(x)\psi(x) $$
 
 This is also known as Born's rule. So, what is a wave function? It is the square root of the probability density.
+
+In 1925 Erwin Schrödinger formulated an equation that predicts how the wave function evolves over time. Here it is:
+
+$$ i\hbar\frac{\partial}{\partial t}\psi = \frac{-\hbar^2}{2m}\nabla^2\psi + U\psi $$
+
+This is the famous Schrödinger equation. We won't derive it. Actually it is impossible to fully derive. But you can justify it. Anyway, if you know the wave function at one moment the equation will predict its future. This equation is responsible for the double slit experiment. If you plug in the double slit system in the equation you will get an interference pattern. This is why the answer to "is it a particle or a wave?" is "probability". This weird phenomena is a compromise of wave/particle duality. It is not very satisfying but this is how nature operates on the micro level.
