@@ -2,4 +2,4 @@ Welcome to the Dirac Engine Wiki! Here you will find everything you need to star
 
 * Need to refresh your quantum mechanics knowledge or to learn the basics? See Dirac Engine's [Quantum Mechanics 101 guide](Quantum-Mechanics-101).
 
-* Need help with installation or set up? Read how to [Power Up]() the Dirac Engine.
+* Need help with installation or set up? Read how to [Power Up](Powering-Up-The-Engine) the Dirac Engine.
