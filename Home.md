@@ -4,8 +4,8 @@
 
 Welcome to the **Dirac Engine Wiki**! Here you will find everything you need to start developing with the Dirac Engine:
 
-* Need to refresh your quantum mechanics knowledge or to learn the basics? See Dirac Engine's [Quantum Mechanics 101 guide](Quantum-Mechanics-101).
+* Need to refresh your quantum mechanics knowledge or to learn the basics? See the Dirac Engine's [Quantum Mechanics 101](Quantum-Mechanics-101) guide. We have covered the concepts of what a quantum is, basic quantum mechanics math, the wave function and spinors.
 
-* Need help with installation or set up? Read how to [Power Up](Powering-Up-The-Engine) the Dirac Engine.
+* Need help with installation or set up? Read how to [Power Up](Powering-Up-The-Engine) the Dirac Engine. This is a full installation and set up guide.
 
-* Want to know how the source code works under the hood? Check out [Under The Hood](Under-The-Hood) page.
+* Want to know how the source code works under the hood? Check out [Under The Hood](Under-The-Hood) page. You will save a lot of time when browsing the source code.
