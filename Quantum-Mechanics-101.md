@@ -54,7 +54,7 @@ $$ \braket{\psi|\psi} = \alpha^2\braket{0|0} + \alpha\beta\braket{0|1} + \alpha\
 
 To get the dot product equation we must set: $\braket{n|n} = 1$ and $\braket{n|m} = 0$. We can use the Kronecker delta to state that:
 
-$$ \braket{\mu|\nu} = \delta_{\mu\nu} $$
+$$ \boxed{ \braket{\mu|\nu} = \delta_{\mu\nu} } $$
 
 One last thing. If $\alpha$ and $\beta$ are complex numbers the math is a bit different. We have to define that:
 
@@ -70,4 +70,12 @@ This concludes our quantum state journey. But how does these probabilities expla
 
 In the last chapter we saw that the quantum state encapsulates all possible events and their probability amplitudes. Let's consider the general case. We have a quantum state with $N$ events. The probability amplitude of state $n$ is $\alpha_n$. So the equation for the quantum state is:
 
-$$ \ket\psi = \sum_0^N \alpha_n \ket n $$
+$$ \ket\psi = \sum_{n=0}^N \alpha_n \ket n $$
+
+For shorthand we will denote the sum from $0$ to $N$ as just the sum over the dummy variable $n$. Ok, let's now find the state's inner product:
+
+$$ \braket{\psi|\psi} = \sum_n \alpha_n^* \alpha_n $$
+
+Don't forget the Kronecker delta equation. We can use the vector interpretation of the ket to claim that the probability amplitude is related to the inner product of the basis and quantum states:
+
+$$ \alpha_n = \braket{n|\psi} $$
