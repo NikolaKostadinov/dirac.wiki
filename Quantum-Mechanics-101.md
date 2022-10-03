@@ -68,3 +68,6 @@ This concludes our quantum state journey. But how does these probabilities expla
 
 ## What is a wave function ?
 
+In the last chapter we saw that the quantum state encapsulates all possible events and their probability amplitudes. Let's consider the general case. We have a quantum state with $N$ events. The probability amplitude of state $n$ is $\alpha_n$. So the equation for the quantum state is:
+
+$$ \ket\psi = \sum_0^N \alpha_n \ket n $$
