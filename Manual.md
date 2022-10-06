@@ -1,48 +1,52 @@
 ## Overview
 
-**Dirac Engine v0.0.1 Manual**
+### Dirac Engine v0.0.1 Manual
 
-Contents:
+This is the official documentation for the Dirac Engine. Here you will find information for all functions, classes and their methods.
 
-* [Complex](#Complex)
-* [Spinor2](#Spinor2)
-* [Spinor4](#Spinor4)
-* [Base](#Base)
-* [Basis2](#Basis2)
-* [Basis3](#Basis3)
-* [Field1](#Field1)
-* [Field2](#Field2)
-* [Field3](#Field3)
-* [WaveFunc1](#WaveFunc1)
-* [WaveFunc2](#WaveFunc2)
-* [WaveFunc3](#WaveFunc3)
-* [Pauli](#Pauli)
-* [Dirac](#Dirac)
+Here is a list of contents:
 
-## Complex
+### Contents:
 
-## Spinor2
+* [class Complex](#class-Complex)
+* [class Spinor2](#class-Spinor2)
+* [class Spinor4](#class-Spinor4)
+* [class Base](#class-Base)
+* [class Basis2](#class-Basis2)
+* [class Basis3](#class-Basis3)
+* [class Field1](#class-Field1)
+* [class Field2](#class-Field2)
+* [class Field3](#class-Field3)
+* [class WaveFunc1](#class-WaveFunc1)
+* [class WaveFunc2](#class-WaveFunc2)
+* [class WaveFunc3](#class-WaveFunc3)
+* [class Pauli](#class-Pauli)
+* [class Dirac](#class-Dirac)
 
-## Spinor4
+## class Complex
 
-## Base
+## class Spinor2
 
-## Basis2
+## class Spinor4
 
-## Basis3
+## class Base
 
-## Field1
+## class Basis2
 
-## Field2
+## class Basis3
 
-## Field3
+## class Field1
 
-## WaveFunc1
+## class Field2
 
-## WaveFunc2
+## class Field3
 
-## WaveFunc3
+## class WaveFunc1
 
-## Pauli
+## class WaveFunc2
 
-## Dirac
+## class WaveFunc3
+
+## class Pauli
+
+## class Dirac
