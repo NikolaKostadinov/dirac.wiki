@@ -7,17 +7,17 @@ Contents:
 * [Complex](#Complex)
 * [Spinor2](#Spinor2)
 * [Spinor4](#Spinor4)
-* [Base](Base)
-* [Basis2](Basis2)
-* [Basis3](Basis3)
-* [Field1<class T>](Field1<class-T>)
-* [Field2<class T>](Field2<class-T>)
-* [Field3<class T>](Field3<class-T>)
-* [WaveFunc1](WaveFunc1)
-* [WaveFunc2](WaveFunc2)
-* [WaveFunc3](WaveFunc3)
-* [Pauli](Pauli)
-* [Dirac](Dirac)
+* [Base](#Base)
+* [Basis2](#Basis2)
+* [Basis3](#Basis3)
+* [Field1](#Field1)
+* [Field2](#Field2)
+* [Field3](#Field3)
+* [WaveFunc1](#WaveFunc1)
+* [WaveFunc2](#WaveFunc2)
+* [WaveFunc3](#WaveFunc3)
+* [Pauli](#Pauli)
+* [Dirac](#Dirac)
 
 ## Complex
 
@@ -31,11 +31,11 @@ Contents:
 
 ## Basis3
 
-## Field1<class T>
+## Field1
 
-## Field2<class T>
+## Field2
 
-## Field3<class T>
+## Field3
 
 ## WaveFunc1
 
