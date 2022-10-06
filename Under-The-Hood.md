@@ -1,3 +1,5 @@
-## Overview
+# Under The Hood
 
-$$ f t = k_a T N^D $$
+<p align="center"><img src="https://github.com/NikolaKostadinov/dirac/blob/master/assets/dirac-engine.svg" width=200/></p>
+
+## Overview
