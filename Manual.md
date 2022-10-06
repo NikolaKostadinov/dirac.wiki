@@ -8,7 +8,7 @@ This is the official documentation for the Dirac Engine. Here you will find info
 
 Here is a list of contents:
 
-### Contents:
+## Contents:
 
 * [class Complex](#class-Complex)
 * [class Spinor2](#class-Spinor2)
