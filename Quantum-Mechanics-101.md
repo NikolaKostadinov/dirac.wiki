@@ -1,4 +1,4 @@
-~ Quantum Mechanics 101
+# Quantum Mechanics 101
 
 <p align="center"><img src="https://github.com/NikolaKostadinov/dirac/blob/master/assets/dirac-engine.svg" width=200/></p>
 
