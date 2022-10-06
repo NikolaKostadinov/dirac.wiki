@@ -58,7 +58,7 @@ $$ \braket{\psi|\psi} = \alpha^2\braket{0|0} + \alpha\beta\braket{0|1} + \alpha\
 
 To get the dot product equation we must set: $\braket{n|n} = 1$ and $\braket{n|m} = 0$. We can use the Kronecker delta to state that:
 
-$$ \boxed{ \braket{\mu|\nu} = \delta_{\mu\nu} } $$
+$$ \\braket{\mu|\nu} = \delta_{\mu\nu} $$
 
 One last thing. If $\alpha$ and $\beta$ are complex numbers the math is a bit different. We have to define that:
 
