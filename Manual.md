@@ -1,8 +1,8 @@
-## Overview
-
-### Dirac Engine v0.0.1 Manual
+# Dirac Engine v0.0.1 Manual
 
 <p align="center"><img src="https://github.com/NikolaKostadinov/dirac/blob/master/assets/dirac-engine.svg" width=200/></p>
+
+## Overview
 
 This is the official documentation for the Dirac Engine. Here you will find information for all functions, classes and their methods.
 
