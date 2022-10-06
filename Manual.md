@@ -4,9 +4,9 @@
 
 Contents:
 
-* [Complex](Complex)
-* [Spinor2](Spinor2)
-* [Spinor4](Spinor4)
+* [Complex](#Complex)
+* [Spinor2](#Spinor2)
+* [Spinor4](#Spinor4)
 * [Base](Base)
 * [Basis2](Basis2)
 * [Basis3](Basis3)
