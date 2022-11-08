@@ -84,7 +84,7 @@ Don't forget the Kronecker delta equation. We can use the vector interpretation 
 
 $$ \alpha_n = \braket{n|\psi} $$
 
-This is enough. Let's study a new system based on this general case. We will think about a quantum particle in a box. One dimensional box to be precise. Our "box" will start from $x = -1$ and end at $x = 1$. Our particle could be between $x = -1$ and $x = 1$. The number of points between -1 and 1 is the number of possible. But now we arrive at the paradox: how many points are in this domain? Fortunately, we can use a very useful tool: the integral. The integral is an infinite sum. So here is how our state equation looks like:
+This is enough. Let's study a new system based on this general case. We will think about a quantum particle in a box. One dimensional box to be precise. Our "box" will start from $x = -1$ and end at $x = 1$. Our particle could be between $x = -1$ and $x = 1$. The number of points between -1 and 1 is the number of possible states. But now we arrive at the paradox: how many points are in this domain? Fortunately, we can use a very useful tool: the integral. The integral is an infinite sum. So here is how our state equation looks like:
 
 $$ \ket\psi = \int_{-\infty}^\infty \alpha_x \ket x dx $$
 
