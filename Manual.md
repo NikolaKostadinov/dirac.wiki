@@ -11,8 +11,8 @@ Here is a list of contents:
 ## Contents
 
 * [class Complex](#class-Complex)
-* [class Spinor2](#class-Spinor)
-* [class Spinor4](#class-Bipinor)
+* [class Spinor](#class-Spinor)
+* [class Bispinor](#class-Bipinor)
 * [class Base](#class-Base)
 * [class Basis2](#class-Basis2)
 * [class Basis3](#class-Basis3)
@@ -25,8 +25,8 @@ Here is a list of contents:
 * [class WaveFunc1](#class-WaveFunc1)
 * [class WaveFunc2](#class-WaveFunc2)
 * [class WaveFunc3](#class-WaveFunc3)
-* [class Pauli](#class-Pauli)
-* [class Dirac](#class-Dirac)
+* [class PauliFunc](#class-PauliFunc)
+* [class DiracFunc](#class-DiracFunc)
 
 ## class Complex
 
@@ -58,6 +58,6 @@ Here is a list of contents:
 
 ## class WaveFunc3
 
-## class Pauli
+## class PauliFunc
 
-## class Dirac
+## class DiracFunc
